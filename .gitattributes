@@ -1,0 +1,6 @@
+# Keep scripts as plain UTF-8 text with LF endings so diffs work on GitHub.
+# Several of the old scripts were saved as UTF-16 by SSMS, which GitHub treats as binary.
+* text=auto eol=lf
+*.sql text eol=lf
+*.md  text eol=lf
+*.csv text eol=lf
